@@ -3,8 +3,8 @@ module github.com/ak2k/siplink
 go 1.26.0
 
 require (
-	github.com/emiago/sipgo v1.7.2
-	github.com/icholy/digest v1.2.0
+	github.com/emiago/sipgo v1.7.4
+	github.com/icholy/digest v1.2.1
 )
 
 require (

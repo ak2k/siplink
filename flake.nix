@@ -20,7 +20,7 @@
             src = ./.;
             goSum = ./go.sum;
 
-            vendorHash = "sha256-nxgORgtjUmoDn1Lo4qDd9yYh6mhRJdVQWeYqklu+uKU=";
+            vendorHash = "sha256-ihrtXuWCKzYxGhPHz/U4+h38zA6meRd7WnzkKSI96Zc=";
             
             # Use proxyVendor due to embedded test files in sipgo dependency
             proxyVendor = true;

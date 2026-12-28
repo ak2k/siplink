@@ -1,7 +1,7 @@
 github.com/davecgh/go-spew v1.1.1 h1:vj9j/u1bqnvCEfJOwUhtlOARqs3+rkHYY13jYWTU97c=
 github.com/davecgh/go-spew v1.1.1/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
-github.com/emiago/sipgo v1.7.5 h1:CqMRLT6jibTVrAU/D3wfkLSG1LgNynM7LRxfM2kSZ44=
-github.com/emiago/sipgo v1.7.5/go.mod h1:6pByIgH5KcO0L1w1wm1c9XB+KNrS1/xyw59uFjMqN0M=
+github.com/emiago/sipgo v1.7.6 h1:wtqpZE9vmLrUF0G9TGWX/eysSdZhubaCf9MQMcExDqg=
+github.com/emiago/sipgo v1.7.6/go.mod h1:rnTR+Bid+Jb+dNj2V9e7Y+11X4XOQDtClo2cuxAU3+k=
 github.com/gobwas/httphead v0.1.0 h1:exrUm0f4YX0L7EBwZHuCF4GDp8aJfVeBrlLQrs6NqWU=
 github.com/gobwas/httphead v0.1.0/go.mod h1:O/RXo79gxV8G+RqlR/otEwx4Q36zl9rqC5u12GKvMCM=
 github.com/gobwas/ws v1.6.1 h1:BcmVbOnoO1AXLIA69C6ePvWbHhCLCSYAGULL3RG+0hs=
